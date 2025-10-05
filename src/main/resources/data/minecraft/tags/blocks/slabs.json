@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "wood_plus:walnut_slab",
+    "wood_plus:mahogany_slab",
+    "wood_plus:maple_slab",
+    "wood_plus:pine_slab",
+    "wood_plus:redwood_slab"
+  ]
+}

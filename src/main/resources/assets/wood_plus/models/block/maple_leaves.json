@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "wood_plus:block/maple_leaves",
+    "particle": "wood_plus:block/maple_leaves"
+  }
+}

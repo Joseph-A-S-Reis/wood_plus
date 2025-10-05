@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "wood_plus:redwood_fence",
+    "wood_plus:pine_fence",
+    "wood_plus:walnut_fence",
+    "wood_plus:maple_fence",
+    "wood_plus:mahongany_fence"
+  ]
+}

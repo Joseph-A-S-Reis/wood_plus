@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "wood_plus:maple_leaves",
+    "wood_plus:pine_leaves",
+    "wood_plus:walnut_leaves",
+    "wood_plus:mahogany_leaves",
+    "wood_plus:redwood_leaves"
+  ]
+}

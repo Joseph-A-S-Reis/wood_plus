@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "wood_plus:mahogany_stairs",
+    "wood_plus:walnut_stairs",
+    "wood_plus:pine_stairs",
+    "wood_plus:maple_stairs",
+    "wood_plus:redwood_stairs"
+  ]
+}

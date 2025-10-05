@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "wood_plus:pine_woods",
+  "features": "wood_plus:pine_tree",
+  "step": "vegetal_decoration"
+}

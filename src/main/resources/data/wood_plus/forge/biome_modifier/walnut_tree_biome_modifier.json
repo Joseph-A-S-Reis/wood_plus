@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "wood_plus:walnut_forest",
+  "features": "wood_plus:walnut_tree",
+  "step": "vegetal_decoration"
+}

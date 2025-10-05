@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "wood_plus:maple_log",
+    "wood_plus:mahogany_log",
+    "wood_plus:pine_log",
+    "wood_plus:walnut_log",
+    "wood_plus:redwood_log"
+  ]
+}

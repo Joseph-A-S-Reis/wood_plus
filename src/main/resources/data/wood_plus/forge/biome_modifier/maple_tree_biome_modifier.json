@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "wood_plus:maple_forest",
+  "features": "wood_plus:maple_tree",
+  "step": "vegetal_decoration"
+}

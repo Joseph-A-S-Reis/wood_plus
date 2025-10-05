@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "wood_plus:block/maple_log_top",
+    "up": "wood_plus:block/maple_log_top",
+    "north": "wood_plus:block/maple_log",
+    "east": "wood_plus:block/maple_log",
+    "south": "wood_plus:block/maple_log",
+    "west": "wood_plus:block/maple_log",
+    "particle": "wood_plus:block/maple_log_top"
+  },
+  "render_type": "solid"
+}

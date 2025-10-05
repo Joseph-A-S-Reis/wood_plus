@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "wood_plus:mahogany_forest",
+  "features": "wood_plus:mahogany_tree",
+  "step": "vegetal_decoration"
+}

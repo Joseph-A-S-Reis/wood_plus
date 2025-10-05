@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "wood_plus:block/walnut_planks",
+    "up": "wood_plus:block/walnut_planks",
+    "north": "wood_plus:block/walnut_planks",
+    "east": "wood_plus:block/walnut_planks",
+    "south": "wood_plus:block/walnut_planks",
+    "west": "wood_plus:block/walnut_planks",
+    "particle": "wood_plus:block/walnut_planks"
+  },
+  "render_type": "solid"
+}

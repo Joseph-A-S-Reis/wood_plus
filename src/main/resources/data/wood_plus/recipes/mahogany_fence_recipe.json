@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wood_plus",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "wood_plus:mahogany_planks"
+    },
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "wood_plus:mahogany_planks"
+    },
+    {
+      "item": "wood_plus:mahogany_planks"
+    },
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "wood_plus:mahogany_planks"
+    }
+  ],
+  "result": {
+    "item": "wood_plus:mahongany_fence",
+    "count": 4
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "wood_plus:redwood_forest",
+  "features": "wood_plus:redwood_tree",
+  "step": "vegetal_decoration"
+}

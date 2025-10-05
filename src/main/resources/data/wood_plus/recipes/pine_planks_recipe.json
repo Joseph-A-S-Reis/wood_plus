@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wood_plus",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "wood_plus:pine_log"
+    }
+  ],
+  "result": {
+    "item": "wood_plus:pine_planks",
+    "count": 4
+  }
+}

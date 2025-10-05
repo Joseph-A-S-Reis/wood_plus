@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wood_plus:block/walnut_planks"
+    },
+    "facing=east": {
+      "model": "wood_plus:block/walnut_planks",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wood_plus:block/walnut_planks",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wood_plus:block/walnut_planks",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "wood_plus:block/walnut_planks",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "wood_plus:block/walnut_planks",
+      "x": 90
+    }
+  }
+}

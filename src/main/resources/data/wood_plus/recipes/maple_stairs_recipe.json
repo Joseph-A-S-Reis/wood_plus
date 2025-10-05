@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wood_plus",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "wood_plus:maple_planks"
+    },
+    {
+      "item": "wood_plus:maple_planks"
+    },
+    {
+      "item": "wood_plus:maple_planks"
+    },
+    {
+      "item": "wood_plus:maple_planks"
+    },
+    {
+      "item": "wood_plus:maple_planks"
+    },
+    {
+      "item": "wood_plus:maple_planks"
+    }
+  ],
+  "result": {
+    "item": "wood_plus:maple_stairs",
+    "count": 6
+  }
+}

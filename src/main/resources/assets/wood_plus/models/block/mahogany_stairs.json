@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "wood_plus:block/mahogany_planks",
+    "bottom": "wood_plus:block/mahogany_planks",
+    "top": "wood_plus:block/mahogany_planks",
+    "side": "wood_plus:block/mahogany_planks"
+  },
+  "render_type": "solid"
+}

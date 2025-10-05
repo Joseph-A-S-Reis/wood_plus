@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "wood_plus:redwood_sapling",
+    "wood_plus:maple_sapling",
+    "wood_plus:walnut_sapling",
+    "wood_plus:pine_sapling",
+    "wood_plus:mahogany_sapling"
+  ]
+}

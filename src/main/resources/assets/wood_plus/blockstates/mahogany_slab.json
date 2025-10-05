@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "wood_plus:block/mahogany_slab"
+    },
+    "type=top": {
+      "model": "wood_plus:block/mahogany_slab_top"
+    },
+    "type=double": {
+      "model": "wood_plus:block/mahogany_slab_full"
+    }
+  }
+}

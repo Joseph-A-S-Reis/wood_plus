@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "wood_plus:pine_planks",
+    "wood_plus:maple_planks",
+    "wood_plus:redwood_planks",
+    "wood_plus:mahogany_planks",
+    "wood_plus:walnut_planks"
+  ]
+}

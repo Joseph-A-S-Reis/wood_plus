@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "wood_plus:redwood_forest",
+    "wood_plus:mahogany_forest",
+    "wood_plus:maple_forest",
+    "wood_plus:pine_woods"
+  ]
+}
